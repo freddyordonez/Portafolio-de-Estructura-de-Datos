@@ -16,7 +16,6 @@ class PilaTransaccional {
   push(comando) {
     this.lista.insertarFinal(comando);
   }
-
   /**
    * Desapila y retorna el comando en el tope (Undo).
    * Complejidad Temporal: O(1)
