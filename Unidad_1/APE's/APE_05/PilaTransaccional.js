@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+const { ListaDoblementeEnlazada } = require('./ListaDoble');
+
+>>>>>>> main
 /**
  * Pila (Stack) orientada a Sostenibilidad Computacional.
  * Operaciones fundamentales Push y Pop en O(1) estricto.
@@ -30,4 +35,8 @@ class PilaTransaccional {
   }
 }
 
+<<<<<<< HEAD
 module.exports = PilaTransaccional;
+=======
+module.exports = PilaTransaccional;
+>>>>>>> main
